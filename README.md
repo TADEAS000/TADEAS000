@@ -1,7 +1,7 @@
 <h1 align="center">What's up Tadeáš here!</h1>
-<h3 align="center">I like to edit videos and play games. I'm also trying to learn how to develop games.</h3>
+<h3 align="center">I like to edit videos and play games. I'm also trying to learn how to develop games and apps.</h3>
 
-- 💀🔫Trying to [graduate](https://www.spsmb.cz/) (actually gratuated ain't no way)
+- Offical SPSMB graduate
 
 - 🌱 I’m currently learning **javascript**
 
